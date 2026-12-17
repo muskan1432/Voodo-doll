@@ -1,6 +1,8 @@
 const express = require("express");
 const multer = require("multer");
 const path = require("path");
+const fs = require("fs");
+fs.mkdirSync("public/uploads", { recursive: true });
 const User = require("../models/User");
 const { requireLogin } = require("../middleware/auth");
 

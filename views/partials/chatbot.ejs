@@ -1,0 +1,59 @@
+<button type="button" id="chat-toggle">💬</button>
+
+<div id="chat-box" hidden>
+  <div id="chat-header">Voodo Assistant</div>
+  <div id="chat-messages">
+    <div class="chat-msg bot">Hi! Ask me anything about HR or using Voodo.</div>
+  </div>
+  <form id="chat-form">
+    <input id="chat-input" maxlength="500" placeholder="Type a question" autocomplete="off" required>
+    <button id="chat-send">Send</button>
+  </form>
+</div>
+
+<script>
+(() => {
+  const el = (id) => document.getElementById(id);
+  const box = el("chat-box"), list = el("chat-messages");
+  const input = el("chat-input"), send = el("chat-send");
+
+  function add(text, who) {
+    const msg = document.createElement("div");
+    msg.className = "chat-msg " + who;
+    msg.textContent = text;
+    list.appendChild(msg);
+    list.scrollTop = list.scrollHeight;
+    return msg;
+  }
+
+  el("chat-toggle").onclick = () => {
+    box.hidden = !box.hidden;
+    if (!box.hidden) input.focus();
+  };
+
+  el("chat-form").onsubmit = async (e) => {
+    e.preventDefault();
+    const message = input.value.trim();
+    if (!message || send.disabled) return;
+
+    add(message, "user");
+    input.value = "";
+    send.disabled = true;
+    const reply = add("Typing...", "bot");
+
+    try {
+      const res = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ message }),
+      });
+      reply.textContent = (await res.json()).reply;
+    } catch {
+      reply.textContent = "Something went wrong. Please try again.";
+    }
+
+    send.disabled = false;
+    list.scrollTop = list.scrollHeight;
+  };
+})();
+</script>

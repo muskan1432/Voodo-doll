@@ -1,4 +1,6 @@
 require("dotenv").config();
+const dns = require("dns");
+dns.setServers(["8.8.8.8", "1.1.1.1"]);
 
 const express = require("express");
 const mongoose = require("mongoose");
@@ -9,6 +11,7 @@ const attendanceRoutes = require("./routes/attendance");
 const leaveRoutes = require("./routes/leave");
 const adminRoutes = require("./routes/admin");
 const payrollRoutes = require("./routes/payroll");
+const chatRoutes = require("./routes/chat");
 
 const app = express();
 
@@ -31,6 +34,7 @@ app.use("/employee/leave", leaveRoutes);
 app.use("/admin", adminRoutes);
 app.use("/employee/payroll", payrollRoutes);
 app.use("/payroll", payrollRoutes);
+app.use("/api/chat", chatRoutes);
 
 app.get("/", (req, res) => {
   res.redirect("/login");

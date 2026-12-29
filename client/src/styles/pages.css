@@ -1,0 +1,1120 @@
+/* Source: admin/admins.ejs */
+.page-admin-admins .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+.page-admin-admins .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+.page-admin-admins .full {
+      grid-column: 1 / -1;
+    }
+.page-admin-admins label {
+      font-size: 13px;
+      color: #6b7280;
+      font-weight: 600;
+    }
+.page-admin-admins input {
+      padding: 11px;
+      border: 1px solid #d1d5db;
+      border-radius: 7px;
+      font-family: inherit;
+    }
+.page-admin-admins .submit-btn {
+      margin-top: 20px;
+      padding: 11px 20px;
+      border: none;
+      border-radius: 7px;
+      background: #2563eb;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+.page-admin-admins .error {
+      background: #fee2e2;
+      color: #991b1b;
+      padding: 12px;
+      border-radius: 7px;
+      margin-bottom: 18px;
+    }
+.page-admin-admins .table-container {
+      overflow-x: auto;
+    }
+.page-admin-admins table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+.page-admin-admins th,
+.page-admin-admins td {
+      text-align: left;
+      padding: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.page-admin-admins th {
+      color: #6b7280;
+      font-size: 13px;
+    }
+.page-admin-admins .admin-badge {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 20px;
+      background: #dbeafe;
+      color: #1e40af;
+      font-size: 12px;
+      font-weight: 600;
+    }
+@media (max-width: 700px) {
+.page-admin-admins .form-grid {
+        grid-template-columns: 1fr;
+      }
+.page-admin-admins .full {
+        grid-column: auto;
+      }
+}
+
+/* Source: admin/attendance.ejs */
+.page-admin-attendance .table-container {
+      overflow-x: auto;
+    }
+.page-admin-attendance table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+.page-admin-attendance th,
+.page-admin-attendance td {
+      text-align: left;
+      padding: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.page-admin-attendance th {
+      color: #6b7280;
+      font-size: 13px;
+    }
+.page-admin-attendance .status {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+.page-admin-attendance .present {
+      background: #dcfce7;
+      color: #166534;
+    }
+.page-admin-attendance .absent {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+.page-admin-attendance .half-day {
+      background: #fef3c7;
+      color: #92400e;
+    }
+.page-admin-attendance .leave {
+      background: #dbeafe;
+      color: #1e40af;
+    }
+.page-admin-attendance .empty-state {
+      color: #6b7280;
+      padding: 20px;
+    }
+
+/* Source: admin/dashboard.ejs */
+.page-admin-dashboard .admin-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 25px;
+    }
+.page-admin-dashboard .admin-stat {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 22px;
+    }
+.page-admin-dashboard .admin-stat span {
+      display: block;
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+.page-admin-dashboard .admin-stat strong {
+      font-size: 30px;
+    }
+.page-admin-dashboard .table-container {
+      overflow-x: auto;
+    }
+.page-admin-dashboard table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+.page-admin-dashboard th,
+.page-admin-dashboard td {
+      text-align: left;
+      padding: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.page-admin-dashboard th {
+      color: #6b7280;
+      font-size: 13px;
+    }
+.page-admin-dashboard .view-btn {
+      color: #2563eb;
+      font-weight: 600;
+    }
+.page-admin-dashboard .quick-actions {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+.page-admin-dashboard .quick-action {
+      display: block;
+      padding: 18px;
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      transition: 0.2s;
+    }
+.page-admin-dashboard .quick-action:hover {
+      border-color: #2563eb;
+      transform: translateY(-2px);
+    }
+.page-admin-dashboard .quick-action .icon {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+.page-admin-dashboard .quick-action strong {
+      display: block;
+      margin-bottom: 5px;
+    }
+.page-admin-dashboard .quick-action small {
+      color: #6b7280;
+    }
+.page-admin-dashboard .empty-state {
+      color: #6b7280;
+      padding: 20px 0;
+    }
+@media (max-width: 800px) {
+.page-admin-dashboard .admin-stats,
+.page-admin-dashboard .quick-actions {
+        grid-template-columns: 1fr;
+      }
+}
+
+/* Source: admin/employee-detail.ejs */
+.page-admin-employee-detail .profile-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+.page-admin-employee-detail .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+.page-admin-employee-detail .field.full {
+      grid-column: 1 / -1;
+    }
+.page-admin-employee-detail .field label {
+      font-size: 13px;
+      color: #6b7280;
+      font-weight: 600;
+    }
+.page-admin-employee-detail input,
+.page-admin-employee-detail textarea {
+      padding: 11px;
+      border: 1px solid #d1d5db;
+      border-radius: 7px;
+      font-family: inherit;
+    }
+.page-admin-employee-detail textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+.page-admin-employee-detail .save-btn {
+      margin-top: 20px;
+      padding: 11px 20px;
+      border: none;
+      border-radius: 7px;
+      background: #2563eb;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+.page-admin-employee-detail .table-container {
+      overflow-x: auto;
+    }
+.page-admin-employee-detail table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+.page-admin-employee-detail th,
+.page-admin-employee-detail td {
+      text-align: left;
+      padding: 13px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.page-admin-employee-detail th {
+      color: #6b7280;
+      font-size: 13px;
+    }
+.page-admin-employee-detail .status {
+      padding: 5px 9px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+.page-admin-employee-detail .pending {
+      background: #fef3c7;
+      color: #92400e;
+    }
+.page-admin-employee-detail .approved {
+      background: #dcfce7;
+      color: #166534;
+    }
+.page-admin-employee-detail .rejected {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+@media (max-width: 700px) {
+.page-admin-employee-detail .profile-grid {
+        grid-template-columns: 1fr;
+      }
+.page-admin-employee-detail .field.full {
+        grid-column: auto;
+      }
+}
+
+/* Source: admin/employees.ejs */
+.page-admin-employees .table-container {
+      overflow-x: auto;
+    }
+.page-admin-employees table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+.page-admin-employees th,
+.page-admin-employees td {
+      text-align: left;
+      padding: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.page-admin-employees th {
+      color: #6b7280;
+      font-size: 13px;
+    }
+.page-admin-employees .view-btn {
+      color: #2563eb;
+      font-weight: 600;
+    }
+.page-admin-employees .empty-state {
+      color: #6b7280;
+      padding: 20px;
+    }
+.page-admin-employees .employee-count {
+      color: #6b7280;
+      margin-bottom: 20px;
+    }
+.page-admin-employees .search-form {
+      display: flex;
+      gap: 10px;
+      margin-top: 18px;
+    }
+.page-admin-employees .search-form input {
+      flex: 1;
+      max-width: 500px;
+      padding: 11px 13px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14px;
+    }
+.page-admin-employees .search-form input:focus {
+      outline: none;
+      border-color: #2563eb;
+    }
+.page-admin-employees .search-form button {
+      padding: 11px 18px;
+      border: none;
+      border-radius: 8px;
+      background: #2563eb;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+.page-admin-employees .search-form button:hover {
+      background: #1d4ed8;
+    }
+.page-admin-employees .clear-search {
+      display: flex;
+      align-items: center;
+      color: #6b7280;
+      font-size: 14px;
+      padding: 0 5px;
+    }
+.page-admin-employees .clear-search:hover {
+      color: #2563eb;
+    }
+
+/* Source: admin/leaves.ejs */
+.page-admin-leaves .table-container {
+      overflow-x: auto;
+    }
+.page-admin-leaves table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+.page-admin-leaves th,
+.page-admin-leaves td {
+      text-align: left;
+      padding: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.page-admin-leaves th {
+      color: #6b7280;
+      font-size: 13px;
+    }
+.page-admin-leaves .status {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+.page-admin-leaves .pending {
+      background: #fef3c7;
+      color: #92400e;
+    }
+.page-admin-leaves .approved {
+      background: #dcfce7;
+      color: #166534;
+    }
+.page-admin-leaves .rejected {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+.page-admin-leaves .actions {
+      display: flex;
+      gap: 7px;
+    }
+.page-admin-leaves .actions button {
+      border: none;
+      border-radius: 6px;
+      padding: 7px 10px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 600;
+    }
+.page-admin-leaves .approve {
+      background: #dcfce7;
+      color: #166534;
+    }
+.page-admin-leaves .reject {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+.page-admin-leaves .empty-state {
+      color: #6b7280;
+      padding: 20px;
+    }
+.page-admin-leaves .leave-action {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-width: 180px;
+    }
+.page-admin-leaves .leave-action form {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+.page-admin-leaves .leave-action textarea {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 12px;
+      resize: vertical;
+    }
+.page-admin-leaves .leave-action textarea:focus {
+      outline: none;
+      border-color: #2563eb;
+    }
+.page-admin-leaves .admin-comment {
+      display: block;
+      margin-top: 7px;
+      color: #6b7280;
+      max-width: 180px;
+    }
+
+/* Source: admin/payroll.ejs */
+.page-admin-payroll .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+.page-admin-payroll .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+.page-admin-payroll .full {
+      grid-column: 1 / -1;
+    }
+.page-admin-payroll label {
+      font-size: 13px;
+      color: #6b7280;
+      font-weight: 600;
+    }
+.page-admin-payroll input,
+.page-admin-payroll select {
+      padding: 11px;
+      border: 1px solid #d1d5db;
+      border-radius: 7px;
+      font-family: inherit;
+    }
+.page-admin-payroll .submit-btn {
+      margin-top: 20px;
+      padding: 11px 20px;
+      border: none;
+      border-radius: 7px;
+      background: #2563eb;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+.page-admin-payroll .table-container {
+      overflow-x: auto;
+    }
+.page-admin-payroll table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+.page-admin-payroll th,
+.page-admin-payroll td {
+      text-align: left;
+      padding: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.page-admin-payroll th {
+      color: #6b7280;
+      font-size: 13px;
+    }
+.page-admin-payroll .status {
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #dcfce7;
+      color: #166534;
+    }
+.page-admin-payroll .calculation {
+      background: #f9fafb;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 18px;
+    }
+.page-admin-payroll .calculation strong {
+      font-size: 20px;
+    }
+@media (max-width: 700px) {
+.page-admin-payroll .form-grid {
+        grid-template-columns: 1fr;
+      }
+.page-admin-payroll .full {
+        grid-column: auto;
+      }
+}
+
+/* Source: employee/attendance.ejs */
+.page-employee-attendance .attendance-actions {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+.page-employee-attendance .btn {
+      border: none;
+      padding: 11px 18px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+.page-employee-attendance .btn-primary {
+      background: #2563eb;
+      color: white;
+    }
+.page-employee-attendance .btn-secondary {
+      background: #e5e7eb;
+      color: #374151;
+    }
+.page-employee-attendance .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+.page-employee-attendance .table-container {
+      overflow-x: auto;
+    }
+.page-employee-attendance table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+.page-employee-attendance th,
+.page-employee-attendance td {
+      text-align: left;
+      padding: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.page-employee-attendance th {
+      color: #6b7280;
+      font-size: 13px;
+    }
+.page-employee-attendance .status {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+.page-employee-attendance .present {
+      background: #dcfce7;
+      color: #166534;
+    }
+.page-employee-attendance .absent {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+/* Source: employee/leave.ejs */
+.page-employee-leave .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+.page-employee-leave .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+.page-employee-leave .form-group.full {
+      grid-column: 1 / -1;
+    }
+.page-employee-leave label {
+      font-size: 14px;
+      color: #4b5563;
+      font-weight: 600;
+    }
+.page-employee-leave input,
+.page-employee-leave select,
+.page-employee-leave textarea {
+      padding: 11px 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 14px;
+    }
+.page-employee-leave textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+.page-employee-leave .submit-btn {
+      margin-top: 18px;
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 11px 20px;
+      border-radius: 7px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+.page-employee-leave .error {
+      background: #fee2e2;
+      color: #991b1b;
+      padding: 12px;
+      border-radius: 7px;
+      margin-bottom: 18px;
+    }
+.page-employee-leave .status {
+      display: inline-block;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+.page-employee-leave .pending {
+      background: #fef3c7;
+      color: #92400e;
+    }
+.page-employee-leave .approved {
+      background: #dcfce7;
+      color: #166534;
+    }
+.page-employee-leave .rejected {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+.page-employee-leave .table-container {
+      overflow-x: auto;
+    }
+.page-employee-leave table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+.page-employee-leave th,
+.page-employee-leave td {
+      text-align: left;
+      padding: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.page-employee-leave th {
+      color: #6b7280;
+      font-size: 13px;
+    }
+.page-employee-leave .admin-comment {
+      display: block;
+      max-width: 220px;
+      color: #374151;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+.page-employee-leave .no-comment {
+      color: #9ca3af;
+    }
+
+/* Source: employee/payroll.ejs */
+.page-employee-payroll .salary-summary {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+.page-employee-payroll .salary-card {
+      background: white;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 22px;
+    }
+.page-employee-payroll .salary-card span {
+      display: block;
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+.page-employee-payroll .salary-card strong {
+      font-size: 24px;
+    }
+.page-employee-payroll .net-card {
+      border: 2px solid #2563eb;
+    }
+.page-employee-payroll .table-container {
+      overflow-x: auto;
+    }
+.page-employee-payroll table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+.page-employee-payroll th,
+.page-employee-payroll td {
+      text-align: left;
+      padding: 14px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.page-employee-payroll th {
+      color: #6b7280;
+      font-size: 13px;
+    }
+.page-employee-payroll .status {
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #dcfce7;
+      color: #166534;
+    }
+@media (max-width: 800px) {
+.page-employee-payroll .salary-summary {
+        grid-template-columns: 1fr;
+      }
+}
+
+/* Source: employee/profile.ejs */
+.page-employee-profile .profile-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 25px;
+      margin-bottom: 25px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+.page-employee-profile .profile-avatar {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: #2563eb;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: 700;
+      overflow: hidden;
+    }
+.page-employee-profile .profile-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+.page-employee-profile .profile-header h2 {
+      margin-bottom: 5px;
+    }
+.page-employee-profile .profile-header p {
+      color: #6b7280;
+    }
+.page-employee-profile .profile-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+.page-employee-profile .profile-field label {
+      display: block;
+      color: #6b7280;
+      font-size: 13px;
+      margin-bottom: 7px;
+      font-weight: 600;
+    }
+.page-employee-profile .profile-field p {
+      font-weight: 500;
+    }
+.page-employee-profile .full-width {
+      grid-column: 1 / -1;
+    }
+.page-employee-profile .editable {
+      margin-top: 30px;
+      padding-top: 25px;
+      border-top: 1px solid #e5e7eb;
+    }
+.page-employee-profile .editable h2 {
+      margin-bottom: 20px;
+    }
+.page-employee-profile .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 18px;
+    }
+.page-employee-profile .form-group label {
+      color: #6b7280;
+      font-size: 13px;
+      font-weight: 600;
+    }
+.page-employee-profile input,
+.page-employee-profile textarea {
+      padding: 11px 12px;
+      border: 1px solid #d1d5db;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 14px;
+    }
+.page-employee-profile textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+.page-employee-profile .save-btn {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 11px 20px;
+      border-radius: 7px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+.page-employee-profile .success {
+      background: #dcfce7;
+      color: #166534;
+      padding: 12px;
+      border-radius: 7px;
+      margin-bottom: 20px;
+    }
+@media (max-width: 700px) {
+.page-employee-profile .profile-grid {
+        grid-template-columns: 1fr;
+      }
+.page-employee-profile .full-width {
+        grid-column: auto;
+      }
+}
+
+/* Source: login.ejs */
+.auth-login-page * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+.auth-login-page {
+      font-family: Arial, sans-serif;
+      background: #2b2f36;
+      color: #1f2937;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+.auth-login-page .login-container {
+      width: 100%;
+      max-width: 420px;
+      padding: 20px;
+    }
+.auth-login-page .brand {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+.auth-login-page .brand h1 {
+      font-size: 34px;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+.auth-login-page .brand p {
+      color: #d1d5db;
+      font-size: 14px;
+    }
+.auth-login-page .login-card {
+      background: #e8eaed;
+      border: 1px solid #d1d5db;
+      border-radius: 14px;
+      padding: 32px;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.22);
+    }
+.auth-login-page .login-card h2 {
+      font-size: 24px;
+      margin-bottom: 7px;
+      color: #111827;
+    }
+.auth-login-page .subtitle {
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+.auth-login-page .error {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #b91c1c;
+      padding: 11px 13px;
+      border-radius: 8px;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+.auth-login-page .form-group {
+      margin-bottom: 18px;
+    }
+.auth-login-page .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 7px;
+    }
+.auth-login-page .form-group input {
+      width: 100%;
+      padding: 12px 13px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      transition: 0.2s;
+    }
+.auth-login-page .form-group input:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    }
+.auth-login-page .form-group input::placeholder {
+      color: #9ca3af;
+    }
+.auth-login-page .login-btn {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border: none;
+      border-radius: 8px;
+      background: #2563eb;
+      color: white;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+.auth-login-page .login-btn:hover {
+      background: #1d4ed8;
+    }
+.auth-login-page .signup-text {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 14px;
+      color: #6b7280;
+    }
+.auth-login-page .signup-text a {
+      color: #2563eb;
+      font-weight: 600;
+      text-decoration: none;
+    }
+.auth-login-page .signup-text a:hover {
+      text-decoration: underline;
+    }
+.auth-login-page .footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 12px;
+      color: #9ca3af;
+    }
+@media (max-width: 480px) {
+.auth-login-page .login-card {
+        padding: 25px 20px;
+      }
+.auth-login-page .brand h1 {
+        font-size: 30px;
+      }
+}
+
+/* Source: signup.ejs */
+.auth-signup-page * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+.auth-signup-page {
+      font-family: Arial, sans-serif;
+      background: #2b2f36;
+      color: #1f2937;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+.auth-signup-page .signup-container {
+      width: 100%;
+      max-width: 420px;
+      padding: 20px;
+    }
+.auth-signup-page .brand {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+.auth-signup-page .brand h1 {
+      font-size: 34px;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+.auth-signup-page .brand p {
+      color: #d1d5db;
+      font-size: 14px;
+    }
+.auth-signup-page .signup-card {
+      background: #e8eaed;
+      border: 1px solid #d1d5db;
+      border-radius: 14px;
+      padding: 32px;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.22);
+    }
+.auth-signup-page .signup-card h2 {
+      font-size: 24px;
+      margin-bottom: 7px;
+      color: #111827;
+    }
+.auth-signup-page .subtitle {
+      color: #6b7280;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+.auth-signup-page .error {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #b91c1c;
+      padding: 11px 13px;
+      border-radius: 8px;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+.auth-signup-page .form-group {
+      margin-bottom: 18px;
+    }
+.auth-signup-page .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 7px;
+    }
+.auth-signup-page .form-group input {
+      width: 100%;
+      padding: 12px 13px;
+      border: 1px solid #c7cbd1;
+      border-radius: 8px;
+      background: #f5f6f8;
+      font-size: 14px;
+      font-family: inherit;
+      outline: none;
+      transition: 0.2s;
+    }
+.auth-signup-page .form-group input:focus {
+      border-color: #2563eb;
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    }
+.auth-signup-page .form-group input::placeholder {
+      color: #9ca3af;
+    }
+.auth-signup-page .signup-btn {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border: none;
+      border-radius: 8px;
+      background: #2563eb;
+      color: white;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+.auth-signup-page .signup-btn:hover {
+      background: #1d4ed8;
+    }
+.auth-signup-page .login-text {
+      text-align: center;
+      margin-top: 22px;
+      font-size: 14px;
+      color: #6b7280;
+    }
+.auth-signup-page .login-text a {
+      color: #2563eb;
+      font-weight: 600;
+      text-decoration: none;
+    }
+.auth-signup-page .login-text a:hover {
+      text-decoration: underline;
+    }
+.auth-signup-page .footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 12px;
+      color: #d1d5db;
+    }
+@media (max-width: 480px) {
+.auth-signup-page .signup-card {
+        padding: 25px 20px;
+      }
+.auth-signup-page .brand h1 {
+        font-size: 30px;
+      }
+}
+
+/* Auth templates are not linked to the shared application stylesheet in EJS. */
+.auth-login-page .brand,
+.auth-signup-page .brand {
+  padding: 0;
+  font-size: inherit;
+  font-weight: normal;
+}

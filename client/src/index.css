@@ -1,0 +1,8 @@
+@import './styles/legacy.css';
+@import './styles/pages.css';
+
+.route-loading {
+  padding: 35px;
+  color: #6b7280;
+  font-family: Arial, sans-serif;
+}

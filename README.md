@@ -166,3 +166,37 @@ Notifications
 Payroll reports
 Analytics dashboard
 Cloud-based profile picture and document storage
+## React frontend (migration branch)
+
+The React frontend lives in `client/`. The existing EJS templates and page routes are retained as a fallback; the React API endpoints are implemented separately in `routes/api.js` and use the same Express session, Mongoose models, and existing business rules.
+
+### Development
+
+1. Configure the root `.env` with the same MongoDB, session, and Groq settings used by the original application.
+2. In the project root, install backend dependencies and start Express:
+
+   ```bash
+   npm install
+   npm start
+   ```
+
+3. In a second terminal, install and start the React frontend:
+
+   ```bash
+   cd client
+   npm install
+   npm run dev
+   ```
+
+4. Open the Vite URL shown in the terminal (normally `http://localhost:5173`). Vite proxies `/api` and `/uploads` to the Express server on port 3000.
+
+### Production build
+
+Build the React application and set `USE_REACT=true` in the root `.env` before starting Express:
+
+```bash
+npm run build:client
+npm start
+```
+
+Express then serves `client/dist` and routes browser page requests to the React application. Remove or set `USE_REACT=false` to use the original EJS-rendered application instead.

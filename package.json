@@ -4,6 +4,10 @@
   "description": "Odoo Hackathon 2026",
   "main": "index.js",
   "scripts": {
+    "start": "node server.js",
+    "build:client": "npm --prefix client run build",
+    "dev:client": "npm --prefix client run dev",
+    "lint:client": "npm --prefix client run lint",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
